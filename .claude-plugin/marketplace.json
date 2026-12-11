@@ -10,7 +10,7 @@
   "plugins": [
     {
       "name": "conexio",
-      "displayName": "Conexio: ERP and accounting connector",
+      "displayName": "Conexio for Acomba",
       "source": "./plugins/conexio",
       "description": "Acomba, Avantage, Sage 50 in Claude Code: create and look up invoices, customers... and more!",
       "category": "productivity",

@@ -2,13 +2,13 @@
   <img src="images/schema-conexio-ia-en.png" alt="Claude, Claude Code, ChatGPT, Copilot, Grok, Cursor and your automations connected through Conexio to Acomba, Avantage, Sage 50, QuickBooks, Servicentre, Servex and SQL databases" width="100%">
 </p>
 
-# Conexio: ERP and accounting connector
+# Conexio for Acomba
 
 **Acomba, Avantage, Sage 50: your accounting software, right inside Claude Code.** Conexio is the ERP and accounting
 connector that links your AI assistant to your live data: ask your questions and request your entries, without opening
 your accounting software or re-entering anything.
 
-Conexio by Solution Infomedia. [Français plus bas](#en-français).
+Conexio by Solution Infomedia. [Français plus bas](#en-français--conexio-pour-acomba).
 
 ## Install in Claude Code
 
@@ -96,7 +96,7 @@ The files of this plug-in are under the MIT licence (see `LICENSE`). Use of the 
 
 ---
 
-## En français
+## En français : Conexio pour Acomba
 
 **Acomba, Avantage, Sage 50 : votre logiciel comptable, directement dans Claude Code.** Conexio est le connecteur ERP et
 comptable qui relie votre assistant IA à vos vraies données : posez vos questions et demandez vos écritures, sans ouvrir

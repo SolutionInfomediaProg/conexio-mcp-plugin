@@ -1,7 +1,7 @@
 {
   "name": "conexio",
-  "displayName": "Conexio: ERP and accounting connector",
-  "version": "1.0.0",
+  "displayName": "Conexio for Acomba",
+  "version": "1.0.1",
   "description": "Acomba, Avantage, Sage 50 in Claude Code: create and look up invoices, customers... and more!",
   "author": {
     "name": "Solution Infomedia",
