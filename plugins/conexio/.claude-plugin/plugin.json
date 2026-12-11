@@ -1,0 +1,33 @@
+{
+  "name": "conexio",
+  "displayName": "Conexio: ERP and accounting connector",
+  "version": "1.0.0",
+  "description": "Acomba, Avantage, Sage 50 in Claude Code: create and look up invoices, customers... and more!",
+  "author": {
+    "name": "Solution Infomedia",
+    "email": "operations@solutioninfomedia.com",
+    "url": "https://conexio.dev/?utm_source=claude-code&utm_medium=fiche-magasin&utm_campaign=magasins-ia"
+  },
+  "homepage": "https://conexio.dev/?utm_source=claude-code&utm_medium=fiche-magasin&utm_campaign=magasins-ia",
+  "repository": "https://github.com/SolutionInfomediaProg/conexio-mcp-plugin",
+  "license": "MIT",
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://docs.conexio.dev/guides/assistants-ia?utm_source=claude-code&utm_medium=fiche-magasin&utm_campaign=magasins-ia",
+  "supportUrl": "https://conexio.dev/contact/?utm_source=claude-code&utm_medium=fiche-magasin&utm_campaign=magasins-ia",
+  "privacyPolicyUrl": "https://conexio.dev/politique-de-confidentialite/?utm_source=claude-code&utm_medium=fiche-magasin&utm_campaign=magasins-ia",
+  "termsOfServiceUrl": "https://conexio.dev/conditions-dutilisation/?utm_source=claude-code&utm_medium=fiche-magasin&utm_campaign=magasins-ia",
+  "keywords": [
+    "acomba",
+    "avantage",
+    "sage-50",
+    "accounting-software",
+    "accounting-connector",
+    "erp-connector",
+    "invoicing",
+    "customer-invoice",
+    "supplier-invoice",
+    "automation",
+    "logiciel-comptable",
+    "facturation"
+  ]
+}

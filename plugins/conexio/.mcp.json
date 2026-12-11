@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "conexio": {
+      "type": "http",
+      "url": "https://mcp.conexio.dev/mcp"
+    },
+    "conexio-kb": {
+      "type": "http",
+      "url": "https://mcp-kb.conexio.dev/api/mcp"
+    }
+  }
+}

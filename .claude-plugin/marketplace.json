@@ -1,0 +1,20 @@
+{
+  "name": "solutioninfomedia",
+  "owner": {
+    "name": "Solution Infomedia",
+    "email": "operations@solutioninfomedia.com"
+  },
+  "metadata": {
+    "description": "Conexio by Solution Infomedia: ERP and accounting connector. Acomba, Avantage, Sage 50 in Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "conexio",
+      "displayName": "Conexio: ERP and accounting connector",
+      "source": "./plugins/conexio",
+      "description": "Acomba, Avantage, Sage 50 in Claude Code: create and look up invoices, customers... and more!",
+      "category": "productivity",
+      "homepage": "https://conexio.dev/?utm_source=claude-code&utm_medium=fiche-magasin&utm_campaign=magasins-ia"
+    }
+  ]
+}
