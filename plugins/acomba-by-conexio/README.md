@@ -1,4 +1,4 @@
-# Acomba by Conexio
+# Acomba, by Conexio
 
 Acomba: your accounting software, right inside your AI assistant. Conexio, by Solution Infomedia, is the ERP and accounting connector that links your assistant to your live data.
 
