@@ -68,6 +68,11 @@ claude mcp add --transport http --scope user conexio https://mcp.conexio.dev/mcp
 - Privacy policy: https://conexio.dev/politique-de-confidentialite/?utm_source=claude-code&utm_medium=fiche-magasin&utm_campaign=magasins-ia
 - Terms of use: https://conexio.dev/conditions-dutilisation/?utm_source=claude-code&utm_medium=fiche-magasin&utm_campaign=magasins-ia
 
+## Licence
+
+The files of this plug-in are under the MIT licence (see `LICENSE`). Use of the Conexio service is governed by the
+Conexio terms of use.
+
 ---
 
 ## En français
