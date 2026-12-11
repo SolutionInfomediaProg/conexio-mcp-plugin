@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="plugins/conexio/assets/icon.png" alt="Conexio" width="120">
+  <img src="images/schema-conexio-ia-en.png" alt="Claude, Claude Code, ChatGPT, Copilot, Grok, Cursor and your automations connected through Conexio to Acomba, Avantage, Sage 50, QuickBooks, Servicentre, Servex and SQL databases" width="100%">
 </p>
 
 # Conexio: ERP and accounting connector
@@ -103,6 +103,10 @@ comptable qui relie votre assistant IA à vos vraies données : posez vos questi
 votre logiciel comptable ni ressaisir quoi que ce soit.
 
 Conexio par Solution Infomedia.
+
+<p align="center">
+  <img src="images/schema-conexio-ia-fr.png" alt="Claude, Claude Code, ChatGPT, Copilot, Grok, Cursor et vos automatisations branchés par Conexio sur Acomba, Avantage, Sage 50, QuickBooks, Servicentre, Servex et vos bases SQL" width="100%">
+</p>
 
 ### Installer dans Claude Code
 
