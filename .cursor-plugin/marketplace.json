@@ -9,9 +9,9 @@
   },
   "plugins": [
     {
-      "name": "acomba-by-conexio",
-      "source": "plugins/acomba-by-conexio",
-      "description": "Acomba, by Conexio: create and look up Acomba invoices, customers... and more, from your AI assistant."
+      "name": "conexio-for-acomba",
+      "source": "plugins/conexio-for-acomba",
+      "description": "Conexio for Acomba: create and look up Acomba invoices, customers... and more, from your AI assistant."
     }
   ]
 }

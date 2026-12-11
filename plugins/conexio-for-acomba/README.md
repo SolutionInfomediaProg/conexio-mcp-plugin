@@ -1,4 +1,4 @@
-# Acomba, by Conexio
+# Conexio for Acomba
 
 Acomba: your accounting software, right inside your AI assistant. Conexio, by Solution Infomedia, is the ERP and accounting connector that links your assistant to your live data.
 
@@ -19,6 +19,10 @@ Try: *Which invoices from "your customer" are unpaid?* or *Create a customer in 
 A Conexio subscription, a Conexio user account and the Conexio agent installed next to your accounting software. Conexio also connects Avantage and Sage 50.
 
 Acomba is the property of its respective owner. Conexio is an independent connector.
+
+## En français : Conexio pour Acomba
+
+Acomba, votre logiciel comptable, directement dans votre assistant IA. Conexio, par Solution Infomedia, est le connecteur ERP et comptable qui relie votre assistant à vos vraies données : créez et consultez factures, clients, fournisseurs, produits, commandes, soumissions et paiements. Chaque création passe par un aperçu que vous confirmez avant l'écriture. Requis : un abonnement à Conexio, un compte d'usager Conexio et l'agent Conexio installé près de votre logiciel comptable. Conexio relie aussi Avantage et Sage 50.
 
 ## Support
 
