@@ -1,0 +1,27 @@
+{
+  "name": "acomba-by-conexio",
+  "version": "1.0.0",
+  "description": "Acomba by Conexio: create and look up Acomba invoices, customers... and more, from your AI assistant.",
+  "author": {
+    "name": "Solution Infomedia",
+    "email": "operations@solutioninfomedia.com"
+  },
+  "homepage": "https://conexio.dev/?utm_source=grok&utm_medium=fiche-magasin&utm_campaign=magasins-ia",
+  "repository": "https://github.com/SolutionInfomediaProg/conexio-mcp-plugin",
+  "license": "MIT",
+  "keywords": [
+    "Acomba",
+    "Avantage",
+    "Sage 50",
+    "accounting software",
+    "accounting connector",
+    "ERP connector",
+    "invoicing",
+    "invoice creation",
+    "customer invoice",
+    "supplier invoice",
+    "automation",
+    "process automation"
+  ],
+  "logo": "assets/logo.png"
+}

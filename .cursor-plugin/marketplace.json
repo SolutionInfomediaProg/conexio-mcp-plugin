@@ -1,0 +1,17 @@
+{
+  "name": "solutioninfomedia",
+  "owner": {
+    "name": "Solution Infomedia",
+    "email": "operations@solutioninfomedia.com"
+  },
+  "metadata": {
+    "description": "Conexio by Solution Infomedia"
+  },
+  "plugins": [
+    {
+      "name": "acomba-by-conexio",
+      "source": "plugins/acomba-by-conexio",
+      "description": "Acomba by Conexio: create and look up Acomba invoices, customers... and more, from your AI assistant."
+    }
+  ]
+}

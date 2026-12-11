@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "conexio": {
+      "url": "https://mcp.conexio.dev/mcp"
+    }
+  }
+}
