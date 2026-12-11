@@ -12,7 +12,7 @@
   "repository": "https://github.com/SolutionInfomediaProg/conexio-mcp-plugin",
   "license": "MIT",
   "icon": "./assets/icon.png",
-  "documentationUrl": "https://docs.conexio.dev/guides/assistants-ia?utm_source=claude-code&utm_medium=fiche-magasin&utm_campaign=magasins-ia",
+  "documentationUrl": "https://docs.conexio.dev/?utm_source=claude-code&utm_medium=fiche-magasin&utm_campaign=magasins-ia",
   "supportUrl": "https://conexio.dev/contact/?utm_source=claude-code&utm_medium=fiche-magasin&utm_campaign=magasins-ia",
   "privacyPolicyUrl": "https://conexio.dev/politique-de-confidentialite/?utm_source=claude-code&utm_medium=fiche-magasin&utm_campaign=magasins-ia",
   "termsOfServiceUrl": "https://conexio.dev/conditions-dutilisation/?utm_source=claude-code&utm_medium=fiche-magasin&utm_campaign=magasins-ia",
